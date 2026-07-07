@@ -1,0 +1,10 @@
+##gff-version 3
+##sequence-region NC_092036.1 1 1000000
+NC_092036.1	Gnomon	gene	19118	25730	.	+	.	ID=gene-LOC112783183;Name=LOC112783183;gene=LOC112783183;gbkey=Gene;gene_biotype=protein_coding
+NC_092036.1	Gnomon	gene	50000	60000	.	+	.	ID=gene-LOC112000200;Name=LOC112000200;gene=LOC112000200;gbkey=Gene;gene_biotype=protein_coding
+NC_092036.1	Gnomon	gene	80000	95000	.	-	.	ID=gene-LOC112000300;Name=LOC112000300;gene=LOC112000300;gbkey=Gene;gene_biotype=protein_coding
+NC_092036.1	Gnomon	gene	120000	140000	.	+	.	ID=gene-LOC112000400;Name=LOC112000400;gene=LOC112000400;gbkey=Gene;gene_biotype=protein_coding
+##sequence-region NC_092037.1 1 1000000
+NC_092037.1	Gnomon	gene	10000	20000	.	+	.	ID=gene-LOC113000100;Name=LOC113000100;gene=LOC113000100;gbkey=Gene;gene_biotype=protein_coding
+NC_092037.1	Gnomon	gene	30000	45000	.	+	.	ID=gene-LOC113000200;Name=LOC113000200;gene=LOC113000200;gbkey=Gene;gene_biotype=protein_coding
+NC_092037.1	Gnomon	gene	60000	70000	.	+	.	ID=gene-LOC113000300;Name=LOC113000300;gene=LOC113000300;gbkey=Gene;gene_biotype=protein_coding

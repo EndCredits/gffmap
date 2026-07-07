@@ -1,0 +1,11 @@
+# macOS Shit
+.DS_Store
+
+# build files
+gffmap
+
+# Design docs
+DESIGN.md
+
+# Milestones
+MILESTONES.md

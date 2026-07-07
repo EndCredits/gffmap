@@ -1,0 +1,7 @@
+##gff-version 3
+Arahy.01	maker	gene	19000	25000	.	+	.	ID=Arahy.01g000100;Name=Arahy.01g000100
+Arahy.01	maker	gene	50000	60000	.	+	.	ID=Arahy.01g000200;Name=Arahy.01g000200
+Arahy.01	maker	gene	81000	94000	.	+	.	ID=Arahy.01g000300;Name=Arahy.01g000300
+Arahy.01	maker	gene	125000	135000	.	+	.	ID=Arahy.01g000400;Name=Arahy.01g000400
+Arahy.02	maker	gene	10000	20000	.	+	.	ID=Arahy.02g000100;Name=Arahy.02g000100
+Arahy.02	maker	gene	30000	45000	.	+	.	ID=Arahy.02g000200;Name=Arahy.02g000200
